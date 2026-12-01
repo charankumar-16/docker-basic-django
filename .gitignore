@@ -1,0 +1,17 @@
+# Virtual environments (unwanted packages)
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local database & environment secrets
+db.sqlite3
+.env
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
